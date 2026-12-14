@@ -37,14 +37,18 @@ ARTICLE 1 — DEFINITIONS
     Purchaser — specifically, the Purchaser's immediate or extended family
     members, domestic household members, and personal friends known
     individually to the Purchaser. "Friends and Family" EXPRESSLY EXCLUDES:
-      (a) Any corporation, LLC, partnership, sole proprietorship acting in a
-          business capacity, enterprise, government agency, institution,
-          non-profit organization, or other legal entity;
+      (a) Any corporation, LLC, partnership, family office, investment vehicle,
+          commercial trust, sole proprietorship acting in a business capacity,
+          enterprise, government agency, institution, non-profit organization,
+          or other legal entity;
       (b) Coworkers, colleagues, employees, contractors, clients, vendors, or
           customers where the sharing relates to any work, business,
           commercial, or institutional purpose;
       (c) Public audiences, online communities, followers, subscribers,
-          mailing lists, chat servers, forums, or anonymous third parties.
+          mailing lists, chat servers, forums, or anonymous third parties;
+      (d) Any syndicate, group-buy, fractionalized ownership pool, or
+          cost-sharing arrangement formed to split the purchase price of a
+          license mint.
 
 1.4 "Authorized Recipient" means a natural person who qualifies as Friends and
     Family of a valid Purchaser and receives a copy of the Software directly
@@ -90,20 +94,25 @@ ARTICLE 2 — EXCLUSIVE PRIVATE OWNERSHIP
 ARTICLE 3 — LICENSE GRANT & "FRIENDS AND FAMILY" SHARING (UPON PURCHASE)
 ================================================================================
 
-3.1 Personal Grant Upon Purchase. Subject to full compliance with this License
-    and verifiable purchase from Licensor, Licensor grants Purchaser a
+3.1 Personal Grant Upon Purchase (License Mint). Subject to full compliance
+    with this License and verifiable purchase of a cryptographically signed
+    license certificate ("Mint") from Licensor, Licensor grants Purchaser a
     personal, non-exclusive, revocable, non-transferable (except as expressly
     permitted in Section 3.2) license to install and execute the Software on
     Purchaser's personal machines strictly for private, non-commercial use.
+    All Mint purchases are final and non-refundable upon issuance/delivery.
 
 3.2 Promoting Limited "Friends and Family" Distribution Upon Purchase.
-    Upon valid purchase, Licensor expressly promotes and permits Purchaser to
-    privately share and distribute unmodified copies of the Software ONLY to
-    Purchaser's Friends and Family, strictly subject to ALL of the following
-    conditions:
-      (a) Valid Purchase Prerequisite: Sharing is open ONLY upon and following
-          a valid purchase by the Purchaser. Unpurchased copies carry no
-          sharing or usage rights whatsoever.
+    Upon valid purchase of a Mint, Licensor expressly promotes and permits
+    Purchaser to privately share and distribute unmodified copies of the
+    Software ONLY to Purchaser's Friends and Family, strictly subject to ALL
+    of the following conditions:
+      (a) Valid Purchase Prerequisite & Anti-Pooling: Sharing is open ONLY
+          upon and following a valid, individually funded purchase by the
+          Purchaser. Unpurchased copies carry no sharing or usage rights
+          whatsoever. Pooling funds, group-buys, or splitting the cost of a
+          Mint across multiple parties to claim "Friends and Family" status
+          is strictly prohibited and voids the Mint immediately.
       (b) Private Personal Use Only: Every Authorized Recipient may use the
           Software strictly for their own private, personal, non-commercial
           computing.
@@ -128,10 +137,12 @@ ARTICLE 3 — LICENSE GRANT & "FRIENDS AND FAMILY" SHARING (UPON PURCHASE)
 ARTICLE 4 — CONSTANT MAINTENANCE & LIFECYCLE GOVERNANCE
 ================================================================================
 
-4.1 Continuous Maintenance Commitment. Licensor actively and continuously
-    maintains the Software, including ongoing security hardening, bug fixes,
-    performance refinements, compatibility updates, and architectural
-    improvements ("Maintenance Releases").
+4.1 Best-Effort Ongoing Maintenance. Licensor intends to actively maintain
+    the Software on a best-effort basis, including security hardening, bug
+    fixes, performance refinements, compatibility updates, and architectural
+    improvements ("Maintenance Releases"). Maintenance is provided at
+    Licensor's sole discretion without any guaranteed uptime, response-time
+    SLA, feature roadmap commitment, or perpetual support obligation.
 
 4.2 Official Channels Only. Maintenance Releases are distributed exclusively
     through Licensor's authorized private update channels. Active Purchasers
@@ -209,6 +220,16 @@ ARTICLE 6 — STRICT GUARDRAILS AGAINST OPEN DISTRIBUTION & ENTERPRISE MISUSE
     work machine, inside a commercial workflow, or inside a startup/company
     environment is strictly prohibited and constitutes unauthorized Commercial
     Use subject to full enterprise sanctions.
+
+6.4 Mandatory Accompaniment of AVN ("Anti-Violence") License.
+    Every license to the Software — including both this FnaF License and any
+    separately executed Commercial or Enterprise License Agreement — is
+    permanently accompanied by and subject to the PiX OS AVN ("Anti-Violence")
+    License v1.0 (LICENSE-AVN). Under NO circumstances may the Software be
+    used by the United States Military, any foreign military, any government/
+    state/national defense or intelligence body, or any third-party contractor
+    thereof, or for any violent, weapons, or military purpose. See LICENSE-AVN
+    for full binding terms.
 
 ================================================================================
 ARTICLE 7 — SANCTIONS, ENFORCEMENT & LEGAL REMEDIES AGAINST MISUSE
