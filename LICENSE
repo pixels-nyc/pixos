@@ -1,0 +1,340 @@
+================================================================================
+                        FnaF ("FRIENDS AND FAMILY") LICENSE
+                                  Version 1.0
+                   Private Ownership & Anti-Commercial License
+================================================================================
+
+Copyright (c) 2026 pixels-nyc / PiX OS. All Rights Reserved.
+Contact: pixels.nyc@proton.me
+
+IMPORTANT — READ CAREFULLY:
+THIS SOFTWARE LICENSE AGREEMENT ("LICENSE" OR "FnaF LICENSE") IS A LEGALLY
+BINDING CONTRACT BETWEEN YOU ("LICENSEE" OR "PURCHASER") AND PIXELS-NYC /
+PIX OS ("LICENSOR"). BY PURCHASING, DOWNLOADING, INSTALLING, COPYING,
+ACCESSING, EXECUTING, OR OTHERWISE USING THE SOFTWARE, YOU AGREE TO BE BOUND
+BY ALL TERMS AND CONDITIONS OF THIS LICENSE. IF YOU DO NOT AGREE TO THESE
+TERMS, DO NOT INSTALL, RUN, COPY, OR USE THE SOFTWARE.
+
+THIS IS NOT AN OPEN-SOURCE LICENSE. NO RIGHTS ARE GRANTED EXCEPT THOSE
+EXPRESSLY STATED HEREIN UPON VALID PURCHASE FROM LICENSOR.
+
+================================================================================
+ARTICLE 1 — DEFINITIONS
+================================================================================
+
+1.1 "Software" means PiX OS and all associated operating system components,
+    source code, object code, compiled binaries, scripts, system images,
+    configuration files, shaders, overlays, daemons, utilities, documentation,
+    updates, patches, and related materials provided by Licensor, whether in
+    whole or in part.
+
+1.2 "Purchaser" means an individual natural person who has validly purchased
+    a personal license to the Software directly from Licensor or an expressly
+    authorized Licensor storefront and holds verifiable proof of purchase.
+
+1.3 "Friends and Family" ("FnaF") means natural persons who have a genuine,
+    pre-existing personal, familial, or household relationship with the
+    Purchaser — specifically, the Purchaser's immediate or extended family
+    members, domestic household members, and personal friends known
+    individually to the Purchaser. "Friends and Family" EXPRESSLY EXCLUDES:
+      (a) Any corporation, LLC, partnership, sole proprietorship acting in a
+          business capacity, enterprise, government agency, institution,
+          non-profit organization, or other legal entity;
+      (b) Coworkers, colleagues, employees, contractors, clients, vendors, or
+          customers where the sharing relates to any work, business,
+          commercial, or institutional purpose;
+      (c) Public audiences, online communities, followers, subscribers,
+          mailing lists, chat servers, forums, or anonymous third parties.
+
+1.4 "Authorized Recipient" means a natural person who qualifies as Friends and
+    Family of a valid Purchaser and receives a copy of the Software directly
+    from that Purchaser strictly in accordance with Article 3.
+
+1.5 "Licensee" refers collectively and individually to any Purchaser and any
+    Authorized Recipient.
+
+1.6 "Enterprise or Commercial Use" means any use, deployment, execution,
+    distribution, bundling, hosting, or exploitation of the Software (a) by
+    or on behalf of any business, enterprise, corporation, agency, or
+    commercial organization; (b) in connection with any revenue-generating
+    activity, commercial product, SaaS, managed service, consulting, or
+    client deliverable; (c) within or alongside any commercial software
+    license, proprietary commercial distribution, or enterprise IT fleet; or
+    (d) to gain direct or indirect commercial, financial, or competitive
+    advantage.
+
+================================================================================
+ARTICLE 2 — EXCLUSIVE PRIVATE OWNERSHIP
+================================================================================
+
+2.1 Sole Ownership. The Software is licensed, not sold. Licensor retains
+    sole, exclusive, and worldwide ownership of all right, title, and interest
+    in and to the Software, including all copyrights, trade secrets,
+    trademarks, service marks, patents (if any), architecture, design,
+    branding ("PiX OS", "pixels-nyc"), and all derivative works thereof.
+
+2.2 Reservation of Rights. All rights not expressly granted to Licensee in
+    this License are strictly reserved by Licensor. Nothing in this License
+    transfers title, grants an open-source license, places any portion of the
+    Software into the public domain, or creates any implied license by
+    estoppel, course of dealing, or otherwise.
+
+2.3 Ephemeral Previews & Disclosures. Any temporary or ephemeral public
+    sharing of portions of code, snapshots, or artifacts by Licensor (for
+    example, time-limited diagnostic or preview shares) does NOT waive
+    Licensor's private ownership, does NOT grant any standing license, and
+    confers zero rights to copy, fork, mirror, redistribute, or reuse such
+    material beyond the explicit scope and duration stated by Licensor.
+
+================================================================================
+ARTICLE 3 — LICENSE GRANT & "FRIENDS AND FAMILY" SHARING (UPON PURCHASE)
+================================================================================
+
+3.1 Personal Grant Upon Purchase. Subject to full compliance with this License
+    and verifiable purchase from Licensor, Licensor grants Purchaser a
+    personal, non-exclusive, revocable, non-transferable (except as expressly
+    permitted in Section 3.2) license to install and execute the Software on
+    Purchaser's personal machines strictly for private, non-commercial use.
+
+3.2 Promoting Limited "Friends and Family" Distribution Upon Purchase.
+    Upon valid purchase, Licensor expressly promotes and permits Purchaser to
+    privately share and distribute unmodified copies of the Software ONLY to
+    Purchaser's Friends and Family, strictly subject to ALL of the following
+    conditions:
+      (a) Valid Purchase Prerequisite: Sharing is open ONLY upon and following
+          a valid purchase by the Purchaser. Unpurchased copies carry no
+          sharing or usage rights whatsoever.
+      (b) Private Personal Use Only: Every Authorized Recipient may use the
+          Software strictly for their own private, personal, non-commercial
+          computing.
+      (c) Unmodified Distribution & License Propagation: Any copy shared with
+          Friends and Family MUST be complete, unaltered, and accompanied by
+          this full FnaF License text intact. Every Authorized Recipient is
+          automatically bound by every restriction, anti-tampering rule, and
+          sanction of this License.
+      (d) No Downstream Public or Chain Redistribution: Authorized Recipients
+          may NOT redistribute the Software publicly, online, or to third
+          parties outside the Purchaser's direct Friends and Family circle.
+      (e) Zero Commercial Consideration: Purchaser may NOT charge fees,
+          accept payment, solicit donations, bundle with paid offerings, or
+          derive any commercial benefit from sharing the Software with
+          Friends and Family.
+      (f) Purchaser Responsibility: Purchaser is responsible for informing
+          each Authorized Recipient of this License and its strict prohibition
+          against tampering, open redistribution, and commercial/enterprise
+          use.
+
+================================================================================
+ARTICLE 4 — CONSTANT MAINTENANCE & LIFECYCLE GOVERNANCE
+================================================================================
+
+4.1 Continuous Maintenance Commitment. Licensor actively and continuously
+    maintains the Software, including ongoing security hardening, bug fixes,
+    performance refinements, compatibility updates, and architectural
+    improvements ("Maintenance Releases").
+
+4.2 Official Channels Only. Maintenance Releases are distributed exclusively
+    through Licensor's authorized private update channels. Active Purchasers
+    in good standing (and their Authorized Recipients, where permitted by
+    Licensor's distribution mechanism) receive access to Maintenance Releases
+    in accordance with their purchase tier.
+
+4.3 Integrity of Maintenance. Licensor reserves the sole right to determine
+    the schedule, scope, architecture, and deprecation of features in
+    Maintenance Releases. Licensor has zero obligation to maintain, support,
+    or patch any installation that has been tampered with, modified, run in
+    violation of this License, or operated in an unsupported commercial
+    environment.
+
+================================================================================
+ARTICLE 5 — STRICT ANTI-TAMPERING & RUNTIME INTEGRITY
+================================================================================
+
+5.1 Prohibition on Tampering & Modification While Running on a Machine.
+    Licensee SHALL NOT, directly or indirectly, on any machine where the
+    Software is installed, loaded, or executing:
+      (a) Modify, patch, alter, inject into, hook, binary-edit, or tamper
+          with the Software's source code, compiled binaries, scripts,
+          daemons, system services, or runtime memory/execution state;
+      (b) Reverse-engineer, decompile, disassemble, decrypt, or attempt to
+          derive or extract protected internal structures, keys, licensing
+          logic, or integrity verification mechanisms;
+      (c) Bypass, disable, spoof, remove, or circumvent any license check,
+          signature verification, telemetry/integrity guard, watermark, or
+          access control embedded in the Software;
+      (d) Remove, obscure, or alter any copyright notice, trademark,
+          proprietary legend, or copy of this FnaF License.
+
+5.2 User Configuration Exception. Only explicitly documented user-space
+    preference files designated by Licensor as user-configurable settings
+    may be adjusted by Licensee, and strictly within their documented schema.
+    No modification to executable code, core logic, or licensing mechanisms
+    is permitted.
+
+5.3 Immediate Forfeiture on Tampering. Any violation of this Article 5
+    immediately and automatically voids Licensee's license, terminates all
+    maintenance and update entitlements, and constitutes a material breach
+    subject to full sanctions under Article 7.
+
+================================================================================
+ARTICLE 6 — STRICT GUARDRAILS AGAINST OPEN DISTRIBUTION & ENTERPRISE MISUSE
+================================================================================
+
+6.1 Absolute Ban on Open / Public Distribution.
+    Licensee SHALL NOT upload, publish, mirror, host, torrent, seed, archive,
+    push to any public or semi-public repository (including GitHub, GitLab,
+    Forgejo, Bitbucket, package registries, container registries, or file-
+    sharing platforms), or otherwise make the Software or any portion thereof
+    accessible to the general public or any party outside the narrow Friends
+    and Family scope of Section 3.2.
+
+6.2 Absolute Ban on Enterprise & Commercial Use.
+    Enterprise or Commercial Use of the Software is STRICTLY PROHIBITED
+    without a separate, written, manually executed Commercial Enterprise
+    License Agreement signed by Licensor. Without limiting the foregoing,
+    Licensee SHALL NOT:
+      (a) Deploy, install, evaluate, or execute the Software on any corporate,
+          enterprise, government, institutional, or employer-owned machine or
+          infrastructure;
+      (b) Use the Software to build, operate, host, support, or deliver any
+          commercial product, service, SaaS, agency work, or client project;
+      (c) Incorporate, link, bundle, wrap, rebrand, white-label, or distribute
+          the Software within or under any commercial software license,
+          proprietary commercial offering, or third-party open-source license
+          (including MIT, Apache, GPL, AGPL, BSD, or similar);
+      (d) Sell, resell, rent, lease, sublicense, assign, or commercially
+          transfer the Software or any license credentials.
+
+6.3 No Dual-Use Loopholes. Using a personal "Friends and Family" copy on a
+    work machine, inside a commercial workflow, or inside a startup/company
+    environment is strictly prohibited and constitutes unauthorized Commercial
+    Use subject to full enterprise sanctions.
+
+================================================================================
+ARTICLE 7 — SANCTIONS, ENFORCEMENT & LEGAL REMEDIES AGAINST MISUSE
+================================================================================
+
+7.1 Automatic Termination Upon Breach. Any breach of Articles 2, 3, 5, or 6
+    causes this License to terminate IMMEDIATELY and AUTOMATICALLY without
+    notice or cure period. Upon termination, Licensee must immediately cease
+    all use, permanently delete and destroy all copies of the Software across
+    all machines and backups, and upon Licensor's request, provide signed
+    written certification of complete destruction within five (5) business
+    days.
+
+7.2 Injunctive & Equitable Relief. Licensee expressly acknowledges that any
+    unauthorized open distribution, tampering, or Enterprise/Commercial Use
+    causes immediate, severe, and irreparable harm to Licensor for which
+    monetary damages alone are inadequate. Licensor is entitled to seek
+    immediate temporary, preliminary, and permanent injunctive relief,
+    takedown orders (including DMCA / statutory copyright takedowns), and
+    specific performance in any court of competent jurisdiction, without the
+    requirement to post a bond or prove actual monetary damages.
+
+7.3 Monetary Sanctions, Statutory Damages & Disgorgement. For any unauthorized
+    Enterprise or Commercial Use, incorporation into commercial software
+    licenses, tampering, or public/open distribution, Licensor reserves the
+    full right to pursue and recover all available legal remedies, including
+    without limitation:
+      (a) Actual damages and full disgorgement of all revenues, profits,
+          cost-savings, or commercial value derived from the unauthorized
+          use or distribution;
+      (b) Maximum statutory damages available under applicable copyright law
+          (including 17 U.S.C. § 504 for willful infringement) and trade
+          secret law (including the Defend Trade Secrets Act, 18 U.S.C.
+          § 1836, and applicable state law);
+      (c) Retroactive enterprise licensing penalties calculated at not less
+          than three times (3x) Licensor's standard commercial enterprise
+          rate per unauthorized machine, seat, or deployment;
+      (d) Full reimbursement of Licensor's reasonable attorneys' fees,
+          forensic/technical investigation expenses, audit costs, and court
+          costs incurred in enforcing this License.
+
+7.4 Compliance Verification & Audit Rights. Where Licensor has a reasonable
+    basis to suspect unauthorized Enterprise or Commercial Use, tampering, or
+    open redistribution, Licensee agrees to cooperate in good faith with a
+    compliance verification and provide written attestation and deployment
+    records within ten (10) business days of written notice.
+
+7.5 Active Legal Presence. Licensor actively monitors for unauthorized public
+    mirrors, commercial misappropriation, and license violations and enforces
+    its intellectual property rights globally through takedown notices,
+    cease-and-desist demands, and civil litigation where warranted.
+
+================================================================================
+ARTICLE 8 — DISCLAIMER OF WARRANTIES
+================================================================================
+
+8.1 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE AND ALL
+    MAINTENANCE RELEASES ARE PROVIDED "AS IS", "WITH ALL FAULTS", AND "AS
+    AVAILABLE", WITHOUT WARRANTY OF ANY KIND, WHETHER EXPRESS, IMPLIED,
+    STATUTORY, OR OTHERWISE.
+
+8.2 LICENSOR EXPRESSLY DISCLAIMS ALL IMPLIED WARRANTIES, INCLUDING WITHOUT
+    LIMITATION ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+    PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, QUIET ENJOYMENT, SYSTEM
+    INTEGRATION, DATA ACCURACY, OR UNINTERRUPTED OR ERROR-FREE OPERATION.
+
+8.3 LICENSEE ASSUMES THE ENTIRE RISK AS TO THE QUALITY, PERFORMANCE, SYSTEM
+    COMPATIBILITY, AND RESULTS OF RUNNING THE SOFTWARE ON LICENSEE'S HARDWARE.
+
+================================================================================
+ARTICLE 9 — LIMITATION OF LIABILITY
+================================================================================
+
+9.1 EXCLUSION OF CONSEQUENTIAL DAMAGES. TO THE MAXIMUM EXTENT PERMITTED BY
+    APPLICABLE LAW, IN NO EVENT SHALL LICENSOR OR ITS AFFILIATES, AUTHORS,
+    OR CONTRIBUTORS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL,
+    EXEMPLARY, PUNITIVE, OR CONSEQUENTIAL DAMAGES WHATSOEVER — INCLUDING
+    WITHOUT LIMITATION LOSS OF PROFITS, LOSS OF DATA, BUSINESS INTERRUPTION,
+    HARDWARE DAMAGE, SYSTEM FAILURE, OR COST OF SUBSTITUTE GOODS OR SERVICES
+    — ARISING OUT OF OR RELATING TO THIS LICENSE OR THE USE OR INABILITY TO
+    USE THE SOFTWARE, EVEN IF LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF
+    SUCH DAMAGES AND REGARDLESS OF THE THEORY OF LIABILITY (CONTRACT, TORT,
+    NEGLIGENCE, STRICT LIABILITY, OR OTHERWISE).
+
+9.2 LIABILITY CAP. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW,
+    LICENSOR'S TOTAL CUMULATIVE AGGREGATE LIABILITY FOR ALL CLAIMS ARISING
+    OUT OF OR RELATING TO THIS LICENSE OR THE SOFTWARE SHALL NOT EXCEED THE
+    TOTAL AMOUNT ACTUALLY PAID BY PURCHASER TO LICENSOR FOR THE SOFTWARE IN
+    THE TWELVE (12) MONTHS IMMEDIATELY PRECEDING THE EVENT GIVING RISE TO
+    LIABILITY (OR, IF NO FEE WAS PAID DIRECTLY BY AN AUTHORIZED RECIPIENT,
+    TEN UNITED STATES DOLLARS ($10.00 USD)).
+
+9.3 ESSENTIAL BASIS. THE DISCLAIMERS AND LIMITATIONS IN ARTICLES 8 AND 9 ARE
+    AN ESSENTIAL BASIS OF THE BARGAIN BETWEEN LICENSOR AND LICENSEE.
+
+================================================================================
+ARTICLE 10 — GENERAL PROVISIONS
+================================================================================
+
+10.1 Governing Law & Venue. This License shall be governed by and construed
+     in accordance with the laws of the State of New York and the federal
+     laws of the United States, without regard to conflict-of-law principles.
+     Any legal action or proceeding arising under this License shall be
+     brought exclusively in the state or federal courts located in New York
+     County, New York, and Licensee irrevocably consents to personal
+     jurisdiction and venue therein.
+
+10.2 Severability. If any provision of this License is held invalid, illegal,
+     or unenforceable by a court of competent jurisdiction, such provision
+     shall be reformed to the minimum extent necessary to make it enforceable
+     while preserving Licensor's intent, and all remaining provisions shall
+     remain in full force and effect.
+
+10.3 Entire Agreement. This License constitutes the entire agreement between
+     Licensor and Licensee regarding the Software and supersedes all prior or
+     contemporaneous understandings, representations, or agreements, except
+     a separate manually executed Commercial Enterprise License Agreement.
+
+10.4 No Waiver. Licensor's failure or delay in enforcing any right or
+     provision of this License shall not constitute a waiver of such right or
+     provision.
+
+10.5 Survival. Articles 1, 2, 5, 6, 7, 8, 9, and 10 shall survive any
+     termination or expiration of this License.
+
+================================================================================
+For commercial/enterprise licensing inquiries or legal notices:
+pixels.nyc@proton.me
+================================================================================
