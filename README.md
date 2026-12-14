@@ -2,7 +2,15 @@
 
 > **Boring. New-Age. Anti-Bloat Linux**
 
-PiX OS is a privately owned, actively maintained Linux operating system and desktop environment engineered for focus, longevity, and zero bloat.
+PiX OS is the privately owned, actively maintained Linux operating system and desktop environment powering **Pixels NYC** internally — engineered for focus, longevity, and zero bloat, and **bound for `v0.9000` prior to release**.
+
+---
+
+## Relationship to Pixels NYC (Public MIT Mission)
+
+- **Pixels NYC (`pixels.nyc`)** operates as a public-interest non-profit mission dedicated to open-sourcing high-quality **MIT-licensed code templates** across all domains and operating systems (such as [`pixels-nyc/themes`](https://github.com/pixels-nyc/themes)), backed by **`CHAINOFGENERATION`** provenance ledgers and careful AI/LLM legal research across major NYC industries to protect the public from predatory copyright and property claims.
+- **PiX OS (`pixels-nyc/pixos`)** is the internal operating system powering that mission, governed separately under the **FnaF v1.0** and **AVN v1.0** licenses below as it progresses toward **`v0.9000`**.
+- **Public Terminal Hub**: [`https://pixels-nyc.github.io/`](https://pixels-nyc.github.io/)
 
 ---
 
